@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#fff;color:#222;width:1600px;height:900px}
+h1{font-size:30px;margin:28px 40px 6px}p.s{margin:0 40px 24px;color:#555;font-size:17px}
+.row{display:flex;align-items:stretch;margin:0 40px 26px;gap:0}
+.st{flex:1;border:2px solid #1a5fb4;background:#eef4fc;border-radius:10px;padding:12px;font-size:16px;line-height:1.35}
+.st b{display:block;font-size:17px;margin-bottom:4px}.st i{color:#1a5fb4;font-style:normal;font-weight:bold}
+.ar{width:44px;display:flex;align-items:center;justify-content:center;font-size:30px;color:#333}
+.once{border-color:#c00;background:#fdeeee}
+h2{font-size:21px;margin:8px 40px 10px}
+</style></head><body>
+<h1>User flow — "Sermon Upload"</h1>
+<p class="s">The only user is the channel owner (our pastor). Sign-in happens once at install; after that every Sunday is fully automatic.</p>
+<h2>A. One-time setup (channel owner)</h2>
+<div class="row">
+<div class="st once"><i>1</i><b>Run installer</b>Double-click on the church PC</div><div class="ar">&#10140;</div>
+<div class="st once"><i>2</i><b>Google sign-in</b>Browser opens Google OAuth consent screen</div><div class="ar">&#10140;</div>
+<div class="st once"><i>3</i><b>Grant scopes</b>youtube.upload, youtube (own channel only)</div><div class="ar">&#10140;</div>
+<div class="st once"><i>4</i><b>Token saved locally</b>Tool confirms the connected channel name (channels.list)</div>
+</div>
+<h2>B. Every Sunday (automatic)</h2>
+<div class="row">
+<div class="st"><i>1</i><b>Recording saved</b>Sermon video copied into watch folder</div><div class="ar">&#10140;</div>
+<div class="st"><i>2</i><b>Auto edit</b>Trim start/end, loudness, 1080p, outro</div><div class="ar">&#10140;</div>
+<div class="st"><i>3</i><b>Upload</b>videos.insert to the owner's channel</div><div class="ar">&#10140;</div>
+<div class="st"><i>4</i><b>Finish</b>thumbnails.set, playlistItems.insert</div><div class="ar">&#10140;</div>
+<div class="st"><i>5</i><b>Notify</b>Pastor gets the video link on his phone</div>
+</div>
+<h2>C. Revoking access</h2>
+<div class="row">
+<div class="st"><b>Any time</b>Owner removes access at Google Account &rarr; Security &rarr; Third-party access, or uninstalls the tool (local token deleted).</div>
+</div>
+</body></html>
